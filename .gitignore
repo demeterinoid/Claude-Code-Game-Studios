@@ -173,3 +173,8 @@ $RECYCLE.BIN/
 # the project root. Anchored so a reports/ folder elsewhere stays tracked.
 /reports/
 /test-results/
+
+# === Games (fork: never published here) ===
+# Each prototypes/<game>/ is its own git checkout of the private repo demeterinoid/<game>.
+prototypes/*/
+design/game-brief.md
